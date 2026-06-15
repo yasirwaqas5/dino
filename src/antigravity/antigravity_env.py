@@ -44,7 +44,7 @@ class AntigravityEnv(ChromeDinoEnv):
     frames_per_step : int
     """
 
-    STATE_SIZE = 10   # override parent's 8
+    STATE_SIZE = 12   # override parent's 10 (base 10 + 2 gravity features)
     N_ACTIONS  = 3    # same 3 actions
 
     _NORM_FLIP_TIME = 300.0   # normalisation denominator for timeSinceFlip
